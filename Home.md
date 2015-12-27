@@ -1,4 +1,4 @@
-Why did I write this library?
+### Why did I write this library?
 
 Initially I needed to remove comments from a JSON file that used open format for property names, and sometimes it could contain regular expressions as values:
 
