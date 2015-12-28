@@ -14,7 +14,7 @@ My search pointed at two libraries, none of which I found useful in the end:
 
 The first one can only remove comments from a simple-formatted JSON, i.e. JSON5 syntax is out of the question.
 
-The second one revealed implementation issues. It relies on regular expressions to do the processing, which is slow and resource consuming, but the main problem is - its is buggy, and most importantly - it doesn't even have any provision for supporting `'`, `"` and \` inside regular expressions, breaking those whenever encountered.
+The second one relies on regular expressions to do the processing, which is slow and resource consuming, but the main problem is - its is buggy, and most importantly - it doesn't have any provision for supporting `'`, `"` and \` inside regular expressions, breaking those whenever encountered.
 
 And if any such library doesn't come with 100% code coverage, it deserves to be thrown away.
 
