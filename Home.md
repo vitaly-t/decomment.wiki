@@ -18,4 +18,6 @@ The second one relies on regular expressions, which is slow and resource consumi
 
 And if any such library doesn't come with 100% code coverage, it deserves to be thrown away.
 
-So there I was, writing this simple library that would work in all cases, to be fast and without issues. I have provided 100% coverage and every test I could think of from the very beginning. And if I missed something - please let me know.
+So there I was, writing this simple library that would work in all cases, to be fast and without issues.
+
+I have provided 100% coverage and every test I could think of from the very beginning. And if I missed something - please let me know.
